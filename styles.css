@@ -1,0 +1,167 @@
+/* Estilos generales */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    line-height: 1.6;
+    color: #4e342e; /* Marrón Oscuro para el texto */
+    background-color: #fff8e0; /* Amarillo Pastel Claro para el fondo */
+    margin: 0;
+    padding: 20px;
+}
+
+.container {
+    max-width: 1200px;
+    margin: 0 auto;
+    background-color: #ffffff; /* Fondo blanco para contraste */
+    padding: 10%;
+    border-radius: 10px;
+    box-shadow: 0 0 15px rgba(78, 52, 46, 0.1); /* Sombra marrón */
+}
+
+/* Información personal en esquina superior */
+.info-personal {
+    position: absolute;
+    top: 20px;
+    left: 20px;
+    background-color: #fcf5b7; /* Beige/Crema Pastel */
+    padding: 10px 15px;
+    border-radius: 5px;
+    font-size: 14px;
+    box-shadow: 0 2px 5px rgba(78, 52, 46, 0.1);
+    color: #4e342e;
+}
+
+/* Nombre de la materia centrado */
+.materia {
+    text-align: center;
+    margin-bottom: 20px;
+}
+
+.materia h2 {
+    font-size: 1.5em;
+    color: #6d4c41; /* Marrón más claro */
+    margin: 0;
+}
+
+/* Título principal centrado en letras grandes */
+.titulo-principal {
+    text-align: center;
+    font-size: 2.5em;
+    color: #5d4037; /* Marrón Intenso */
+    margin-top: 0;
+    margin-bottom: 30px;
+    padding-bottom: 15px;
+    border-bottom: 2px solid #a1887f; /* Marrón Medio para línea */
+}
+
+/* Índice dinámico */
+.indice {
+    background-color: #fef9c3; /* Amarillo Pastel más saturado */
+    padding: 20px;
+    border-radius: 8px;
+    margin-bottom: 30px;
+    box-shadow: 0 2px 5px rgba(78, 52, 46, 0.05);
+}
+
+.indice h2 {
+    margin-top: 0;
+    color: #4e342e; /* Marrón Oscuro */
+}
+
+.indice ul {
+    padding-left: 20px;
+}
+
+.indice li {
+    margin-bottom: 8px;
+}
+
+.indice a {
+    color: #8d6e63; /* Marrón Rojizo (Link) */
+    text-decoration: none;
+}
+
+.indice a:hover {
+    text-decoration: underline;
+}
+
+/* Contenido principal */
+.contenido {
+    background-color: white;
+    padding: 10%;
+    border-radius: 7%;
+    box-shadow: 0 2px 10px rgba(78, 52, 46, 0.05);
+}
+
+section {
+    margin-bottom: 40px;
+}
+
+h2 {
+    color: #5d4037; /* Marrón Intenso */
+    border-bottom: 1px solid #d7ccc8; /* Línea suave */
+    padding-bottom: 10px;
+    margin-top: 30px;
+}
+
+h3 {
+    color: #6d4c41; /* Marrón más claro */
+    margin-top: 25px;
+}
+
+h4 {
+    color: #8d6e63; /* Marrón Rojizo */
+    margin-top: 20px;
+}
+
+p {
+    margin-bottom: 15px;
+    text-align: justify;
+}
+
+ul {
+    margin-bottom: 15px;
+    padding-left: 20px;
+}
+
+li {
+    margin-bottom: 8px;
+}
+
+strong {
+    color: #4e342e; /* Marrón Oscuro */
+}
+
+/* Estilo para fórmulas (para que resalte un poco) */
+.formula {
+    font-family: 'Courier New', monospace;
+    background-color: #f7f3d8; /* Un amarillo aún más pálido */
+    padding: 10px;
+    border-radius: 5px;
+    display: block;
+    overflow-x: auto;
+    margin-top: 15px;
+    margin-bottom: 15px;
+    text-align: center;
+    color: #2c1a16; /* Marrón casi negro para la fórmula */
+}
+
+/* Responsive */
+@media (max-width: 768px) {
+    body {
+        padding: 0.5rem;
+    }
+    
+    .titulo-principal {
+        font-size: 1.8em;
+    }
+    
+    .info-personal {
+        position: static;
+        text-align: center;
+        margin-bottom: 15px;
+    }
+    
+    .contenido {
+        padding: 2rem;
+    }
+}

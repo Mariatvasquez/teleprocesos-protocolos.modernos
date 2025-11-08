@@ -1,0 +1,163 @@
+<!DOCTYPE html>
+<html lang="es">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Principios de la Transmisión de Datos</title>
+    <link rel="stylesheet" href="styles.css">
+</head>
+<body>
+    <div class="info-personal">
+        <p><strong>Nombre:</strong> María Teresa Vásquez Cordero</p>
+        <p><strong>CI:</strong> 30741772</p>
+    </div>
+    
+    <div class="materia">
+        <h2>Teleprocesos</h2>
+    </div>
+    
+    <h1 class="titulo-principal">Principios de la Transmisión de Datos</h1>
+    
+    <div class="indice">
+        <h2>Índice</h2>
+        <ul>
+            <li><a href="#fundamentos-teleinformatica">1. Fundamentos de la Teleinformática</a>
+                <ul>
+                    <li><a href="#definicion-teleinformatica">1.1. Definición y Conceptos Básicos</a></li>
+                    <li><a href="#componentes-esenciales">1.2. Componentes Esenciales del Teleproceso</a></li>
+                </ul>
+            </li>
+            <li><a href="#principios-transmision">2. Principios Clave de la Transmisión de Datos</a>
+                <ul>
+                    <li><a href="#codificacion-modulacion">2.1. Codificación y Modulación</a></li>
+                    <li><a href="#tipos-transmision">2.2. Tipos de Transmisión</a></li>
+                    <li><a href="#modos-operacion">2.3. Modos de Operación</a></li>
+                    <li><a href="#deteccion-errores">2.4. Detección y Corrección de Errores</a></li>
+                    <li><a href="#leyes-capacidad">2.5. Leyes de Capacidad y Límites Físicos</a></li> <li><a href="#arquitectura-red">2.6. Arquitectura de Red y Protocolos</a></li> </ul>
+            </li>
+        </ul>
+    </div>
+    
+    <div class="contenido">
+        <section id="fundamentos-teleinformatica">
+            <h2>1. Fundamentos de la Teleinformática</h2>
+            
+            <div id="definicion-teleinformatica">
+                <h3>1.1. Definición y Conceptos Básicos</h3>
+                <p>La teleinformática, o teleproceso, representa la simbiosis entre las tecnologías de la información y las telecomunicaciones. Su objetivo fundamental es permitir el procesamiento de datos a distancia, transformando la información en una commodity que puede ser generada, transmitida y consumida desde cualquier punto geográfico. Este concepto, que hoy vivimos a través de Internet y la nube, es el resultado de la evolución de sistemas diseñados para conectar terminales "tontas" con mainframes centrales, sentando las bases técnicas de nuestra conectividad moderna.</p>
+            </div>
+            
+            <div id="componentes-esenciales">
+                <h3>1.2. Componentes Esenciales del Teleproceso: El Ecosistema de la Comunicación</h3>
+                <p>Un sistema de teleproceso es un ecosistema donde cada componente desempeña un rol crítico e interdependiente. Podemos visualizarlo como una cadena de valor de la información:</p>
+                
+                <h4>Fuente y Destino</h4>
+                <p>La fuente es el origen primario de la información, el dato en su estado crudo. Puede ser un ser humano tecleando en una terminal, un sensor midiendo temperatura o una aplicación generando un archivo. El destino es el consumidor final de esa información, que puede ser una pantalla mostrando resultados, una base de datos almacenándolos o otro programa procesándolos. La comunicación puede ser unidireccional (de fuente a destino) o bidireccional, donde los roles se intercambian constantemente.</p>
+                
+                <h4>Transmisor y Receptor</h4>
+                <p>El transmisor actúa como el traductor y acondicionador de la información. Su función no es solo enviar, sino transformar los datos de la fuente en una señal electromagnética optimizada para el viaje. Esto implica procesos de codificación, modulación y compresión. El receptor es el intérprete en el otro extremo; debe captar la señal, a menudo débil y distorsionada por el viaje, y realizar el proceso inverso (demodulación, decodificación) para reconstruir los datos originales de manera inteligible para el destino. La fiabilidad de todo el sistema depende críticamente de la precisión de este dúo.</p>
+                
+                <h4>Canal o Medio de Transmisión</h4>
+                <p>Este es el "camino" físico por el que viaja la señal. La elección del medio tiene implicaciones profundas en la velocidad, alcance y costo de la comunicación.</p>
+                
+                <p><strong>Medios Guiados:</strong> Conducen la señal a través de un camino físico definido. El par trenzado (común en redes Ethernet) es económico pero susceptible a interferencias. El cable coaxial ofrece un mayor ancho de banda y blindaje. La fibra óptica, la autopista de alta gama, utiliza pulsos de luz para transmitir enormes volúmenes de datos a largas distancias con inmunidad total a interferencias electromagnéticas.</p>
+                
+                <p><strong>Medios No Guiados:</strong> La señal se propaga de forma inalámbrica a través del espacio. Las ondas de radio (Wi-Fi, Bluetooth), las microondas (enlaces terrestres y satelitales) y la luz infrarroja son ejemplos. Ofrecen una movilidad incomparable, pero están sujetos a obstáculos, condiciones atmosféricas y interferencias de otras señales.</p>
+            </div>
+        </section>
+        
+        <section id="principios-transmision">
+            <h2>2. Principios Clave de la Transmisión de Datos: La Ciencia del Envío de Bits</h2>
+            <p>Para que los bits (0s y 1s) viajen de forma eficaz a través de estos medios, se aplican una serie de principios y técnicas rigurosas.</p>
+            
+            <div id="codificacion-modulacion">
+                <h3>2.1. Codificación y Modulación</h3>
+                <p>Antes de viajar, los datos digitales deben "vestirse" para el medio. Este proceso es fundamental para la integridad de la comunicación.</p>
+                
+                <h4>Codificación de Línea</h4>
+                <p>Se utiliza en medios guiados que transportan señales digitales. Consiste en crear un "diccionario de voltajes" para representar los bits. El esquema Non-Return-to-Zero (NRZ) es simple (voltaje alto para '1', bajo para '0'), pero sufre de problemas de sincronización en largas secuencias del mismo bit. Esquemas más avanzados como Manchester (usado en Ethernet clásica) codifican cada bit con una transición de voltaje en el medio del intervalo de bit, lo que incorpora la señal de reloj en los datos mismos, garantizando una sincronización robusta.</p>
+                
+                <h4>Modulación (Conversión Digital a Analógica)</h4>
+                <p>Cuando el medio es inherentemente analógico (como el espectro radioeléctrico o las líneas telefónicas tradicionales), debemos "montar" los datos digitales sobre una onda portadora analógica. Esto se hace variando uno o más parámetros de la onda portadora:</p>
+                
+                <ul>
+                    <li><strong>ASK (Modulación por Desplazamiento de Amplitud):</strong> Cambia la altura de la onda para representar '0' y '1'. Es simple pero muy sensible al ruido.</li>
+                    <li><strong>QAM (Modulación de Amplitud en Cuadratura):</strong> Una sofisticada combinación de ASK y PSK que permite transmitir múltiples bits por cada símbolo o cambio de señal, maximizando drásticamente la cantidad de datos enviados en un ancho de banda determinado. Es la técnica clave en modems de banda ancha como el Wi-Fi y la televisión digital.</li>
+                </ul>
+            </div>
+            
+            <div id="tipos-transmision">
+                <h3>2.2. Tipos de Transmisión</h3>
+                <p>La sincronización entre el transmisor y el receptor es crucial para que este último sepa exactamente cuándo comienza y termina cada bit.</p>
+                
+                <h4>Transmisión Asíncrona</h4>
+                <p>Pensada para comunicaciones simples e intermitentes. Los datos se envían carácter a carácter, donde cada carácter es "empaquetado" entre un bit de inicio (que alerta al receptor) y uno o más bits de parada (que marcan el final). Este *overhead* de bits de control por cada carácter la hace menos eficiente para flujos de datos continuos.</p>
+                
+                <h4>Transmisión Síncrona</h4>
+                <p>Diseñada para volúmenes altos y constantes de datos. La sincronización se mantiene de forma continua mediante un reloj compartido (embedido en la señal o a través de un canal separado) o mediante complejos mecanismos de codificación (como Manchester). Al eliminar los bits de inicio/parada por cada carácter, es mucho más eficiente y es la base de todas las redes de datos modernas, como Ethernet e Internet.</p>
+            </div>
+            
+            <div id="modos-operacion">
+                <h3>2.3. Modos de Operación</h3>
+                <p>Este principio define quién puede hablar y cuándo en un enlace de comunicación.</p>
+                
+                <ul>
+                    <li><strong>Simplex:</strong> La comunicación es estrictamente unidireccional (de un solo sentido), como la radiodifusión tradicional.</li>
+                    <li><strong>Semidúplex (Half-Duplex):</strong> La comunicación es bidireccional, pero solo en un sentido a la vez, como un walkie-talkie.</li>
+                    <li><strong>Dúplex Completo (Full-Duplex):</strong> La comunicación es bidireccional y simultánea. Ambos dispositivos pueden transmitir y recibir al mismo tiempo, siendo la base de las conexiones de red modernas.</li>
+                </ul>
+            </div>
+            
+            <div id="deteccion-errores">
+                <h3>2.4. Detección y Corrección de Errores</h3>
+                <p>Ningún medio de transmisión es perfecto. Para garantizar la integridad de los datos, se implementan mecanismos de control.</p>
+                
+                <h4>Detección de Errores</h4>
+                <p>El transmisor añade información redundante para que el receptor pueda verificar su validez.</p>
+                
+                <ul>
+                    <li><strong>Bit de Paridad:</strong> Método simple que detecta un número impar de errores.</li>
+                    <li><strong>Chequeo de Redundancia Cíclica (CRC):</strong> Técnica robusta que trata el bloque de datos como un número binario y utiliza el resto de una división predeterminada como los bits de chequeo. Es omnipresente en las tramas de Ethernet y sistemas de almacenamiento.</li>
+                </ul>
+                
+                <h4>Corrección de Errores y Retransmisión</h4>
+                
+                <ul>
+                    <li><strong>ARQ (Automatic Repeat Request):</strong> La estrategia más común. El receptor detecta un error (usando CRC), descarta la trama y solicita automáticamente su retransmisión (ej. Go-Back-N ARQ).</li>
+                    <li><strong>Códigos de Corrección de Errores (FEC - Forward Error Correction):</strong> Técnica avanzada donde el receptor puede corregir errores por sí mismo sin necesidad de retransmisión, crucial en comunicaciones satelitales o con alta latencia.</li>
+                </ul>
+            </div>
+            
+            <div id="leyes-capacidad">
+                <h3>2.5. Leyes de Capacidad y Límites Físicos</h3>
+                <p>La velocidad máxima de transmisión de datos a través de un canal no es arbitraria; está limitada por leyes físicas que definen la capacidad máxima de cualquier medio:</p>
+                
+                <ul>
+                    <li><strong>Ley de Nyquist:</strong> Establece el límite de la tasa de datos para un canal **libre de ruido**. La tasa de bits máxima es el doble del ancho de banda ($2B$) o $2B \log_2(M)$ donde $M$ es el número de niveles discretos de señal.</li>
+                    <li><strong>Ley de Shannon-Hartley:</strong> Define la capacidad máxima teórica (*C*, medida en bits/segundo) de un canal en presencia de **ruido** (Relación Señal/Ruido o $S/N$).</li>
+                </ul>
+                
+                <h4>Fórmula de Shannon-Hartley (Capacidad del Canal)</h4>
+                <div class="formula">
+                    C = B log₂(1 + S/N)
+                </div>
+                <p>Donde: <strong>C</strong> es la Capacidad del canal (bits/s), <strong>B</strong> es el Ancho de Banda (Hz), y **S/N** es la Relación Señal a Ruido. Esta ley establece el límite absoluto de la velocidad de los teleprocesos.</p>
+            </div>
+
+            <div id="arquitectura-red">
+                <h3>2.6. Arquitectura de Red y Protocolos</h3>
+                <p>Para que dispositivos de diferentes fabricantes y tecnologías puedan comunicarse sin problemas, es necesario un conjunto de reglas y una arquitectura común. Los modelos de referencia OSI y TCP/IP proporcionan este marco.</p>
+                
+                <h4>Capa Física (Nivel 1)</h4>
+                <p>Es la capa más básica. Se ocupa de la transmisión de bits brutos a través del medio. Define las características mecánicas (conectores), eléctricas (niveles de voltaje), funcionales y procedimentales necesarias para activar, mantener y desactivar el enlace físico.</p>
+                
+                <h4>Capa de Enlace de Datos (Nivel 2)</h4>
+                <p>Esta capa toma el flujo de bits crudo de la capa física y lo transforma en un enlace de datos fiable. Sus responsabilidades clave son: **Direccionamiento Físico (MAC)**, **Control de Acceso al Medio (MAC)**, y **Detección y Corrección de Errores** (usando CRC y ARQ).</p>
+                
+                <h4>Capa de Red (Nivel 3)</h4>
+                <p>Esta capa es la responsable del "enrutamiento" lógico de los paquetes a través de múltiples redes, desde el origen hasta el destino final. Su función principal es el **direccionamiento lógico (IP)** y la determinación de la mejor ruta posible.</p>
+            </div>
+        </section>
+    </div>
+</body>
+</html>
